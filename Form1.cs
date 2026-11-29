@@ -224,6 +224,7 @@ namespace Pizza_Project
                 gbCrustType.Enabled = false;
                 gbToppings.Enabled = false;
                 gbWhereToEat.Enabled = false;
+                btnOrderPizza.Enabled = false;
             }
         }
         private void btnResetForm_Click(object sender, EventArgs e)
