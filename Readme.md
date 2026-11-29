@@ -56,7 +56,7 @@ A success message is displayed after confirming the order.
 
 The customization controls are disabled after the order is successfully placed to prevent further modifications.
 
-![Controls Disabled](project-screenshots/Order_Placed_Disable_Controlls.png)
+![Controls Disabled](project-screenshots/Order_Placed_Disable_Controlls_2.png)
 
 ### 5. Reset Form
 
