@@ -1,0 +1,17 @@
+
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Temporary files
+*.cache
+*.log
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
