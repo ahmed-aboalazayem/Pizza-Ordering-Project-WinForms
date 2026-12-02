@@ -25,6 +25,10 @@ The application dynamically updates the order summary and calculates the total p
 - **Order Confirmation:** Displays a confirmation dialog before placing the order.
 - **Order Management:** Disables customization controls after a successful order.
 - **Reset Functionality:** Reset the form and start a new order.
+- **Keyboard Navigation:** Supports keyboard interaction across form controls:
+    - Use `Tab` to navigate between controls and option groups.
+    - Use the `Arrow Keys` to navigate between RadioButton options within the same group.
+    - Use `Space` to select or toggle CheckBox and RadioButton options.
 
 ## 🛠️ Technologies Used
 
