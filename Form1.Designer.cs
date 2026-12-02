@@ -85,7 +85,7 @@
             this.radLarge.Location = new System.Drawing.Point(34, 101);
             this.radLarge.Name = "radLarge";
             this.radLarge.Size = new System.Drawing.Size(52, 17);
-            this.radLarge.TabIndex = 4;
+            this.radLarge.TabIndex = 2;
             this.radLarge.TabStop = true;
             this.radLarge.Tag = "40";
             this.radLarge.Text = "Large";
@@ -98,7 +98,7 @@
             this.radMedium.Location = new System.Drawing.Point(34, 66);
             this.radMedium.Name = "radMedium";
             this.radMedium.Size = new System.Drawing.Size(62, 17);
-            this.radMedium.TabIndex = 3;
+            this.radMedium.TabIndex = 1;
             this.radMedium.TabStop = true;
             this.radMedium.Tag = "30";
             this.radMedium.Text = "Medium";
@@ -111,7 +111,7 @@
             this.radSmall.Location = new System.Drawing.Point(34, 28);
             this.radSmall.Name = "radSmall";
             this.radSmall.Size = new System.Drawing.Size(50, 17);
-            this.radSmall.TabIndex = 2;
+            this.radSmall.TabIndex = 0;
             this.radSmall.TabStop = true;
             this.radSmall.Tag = "20";
             this.radSmall.Text = "Small";
@@ -126,7 +126,7 @@
             this.label1.Location = new System.Drawing.Point(149, 24);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(595, 63);
-            this.label1.TabIndex = 1;
+            this.label1.TabIndex = 20;
             this.label1.Text = "Make Your Pizza";
             // 
             // gbCrustType
@@ -146,7 +146,7 @@
             this.radThickCrust.Location = new System.Drawing.Point(34, 66);
             this.radThickCrust.Name = "radThickCrust";
             this.radThickCrust.Size = new System.Drawing.Size(79, 17);
-            this.radThickCrust.TabIndex = 3;
+            this.radThickCrust.TabIndex = 4;
             this.radThickCrust.TabStop = true;
             this.radThickCrust.Tag = "10";
             this.radThickCrust.Text = "Thick Crust";
@@ -159,7 +159,7 @@
             this.radThinCrust.Location = new System.Drawing.Point(34, 28);
             this.radThinCrust.Name = "radThinCrust";
             this.radThinCrust.Size = new System.Drawing.Size(73, 17);
-            this.radThinCrust.TabIndex = 2;
+            this.radThinCrust.TabIndex = 3;
             this.radThinCrust.TabStop = true;
             this.radThinCrust.Tag = "0";
             this.radThinCrust.Text = "Thin Crust";
@@ -187,7 +187,7 @@
             this.chkGreenPappers.Location = new System.Drawing.Point(165, 100);
             this.chkGreenPappers.Name = "chkGreenPappers";
             this.chkGreenPappers.Size = new System.Drawing.Size(96, 17);
-            this.chkGreenPappers.TabIndex = 13;
+            this.chkGreenPappers.TabIndex = 10;
             this.chkGreenPappers.Tag = "5";
             this.chkGreenPappers.Text = "Green pappers";
             this.chkGreenPappers.UseVisualStyleBackColor = true;
@@ -199,7 +199,7 @@
             this.chkOlives.Location = new System.Drawing.Point(165, 65);
             this.chkOlives.Name = "chkOlives";
             this.chkOlives.Size = new System.Drawing.Size(55, 17);
-            this.chkOlives.TabIndex = 12;
+            this.chkOlives.TabIndex = 8;
             this.chkOlives.Tag = "5";
             this.chkOlives.Text = "Olives";
             this.chkOlives.UseVisualStyleBackColor = true;
@@ -211,7 +211,7 @@
             this.chkOnions.Location = new System.Drawing.Point(165, 30);
             this.chkOnions.Name = "chkOnions";
             this.chkOnions.Size = new System.Drawing.Size(54, 17);
-            this.chkOnions.TabIndex = 11;
+            this.chkOnions.TabIndex = 6;
             this.chkOnions.Tag = "5";
             this.chkOnions.Text = "Onion";
             this.chkOnions.UseVisualStyleBackColor = true;
@@ -223,7 +223,7 @@
             this.chkTomatoes.Location = new System.Drawing.Point(34, 100);
             this.chkTomatoes.Name = "chkTomatoes";
             this.chkTomatoes.Size = new System.Drawing.Size(73, 17);
-            this.chkTomatoes.TabIndex = 10;
+            this.chkTomatoes.TabIndex = 9;
             this.chkTomatoes.Tag = "5";
             this.chkTomatoes.Text = "Tomatoes";
             this.chkTomatoes.UseVisualStyleBackColor = true;
@@ -235,7 +235,7 @@
             this.chkMashrooms.Location = new System.Drawing.Point(34, 65);
             this.chkMashrooms.Name = "chkMashrooms";
             this.chkMashrooms.Size = new System.Drawing.Size(80, 17);
-            this.chkMashrooms.TabIndex = 9;
+            this.chkMashrooms.TabIndex = 7;
             this.chkMashrooms.Tag = "5";
             this.chkMashrooms.Text = "Mushrooms";
             this.chkMashrooms.UseVisualStyleBackColor = true;
@@ -247,7 +247,7 @@
             this.chkExtraChees.Location = new System.Drawing.Point(34, 30);
             this.chkExtraChees.Name = "chkExtraChees";
             this.chkExtraChees.Size = new System.Drawing.Size(83, 17);
-            this.chkExtraChees.TabIndex = 8;
+            this.chkExtraChees.TabIndex = 5;
             this.chkExtraChees.Tag = "5";
             this.chkExtraChees.Text = "Extra Chees";
             this.chkExtraChees.UseVisualStyleBackColor = true;
@@ -270,7 +270,7 @@
             this.radTakeOut.Location = new System.Drawing.Point(175, 28);
             this.radTakeOut.Name = "radTakeOut";
             this.radTakeOut.Size = new System.Drawing.Size(70, 17);
-            this.radTakeOut.TabIndex = 3;
+            this.radTakeOut.TabIndex = 12;
             this.radTakeOut.TabStop = true;
             this.radTakeOut.Text = "Take Out";
             this.radTakeOut.UseVisualStyleBackColor = true;
@@ -282,7 +282,7 @@
             this.radEatIn.Location = new System.Drawing.Point(34, 28);
             this.radEatIn.Name = "radEatIn";
             this.radEatIn.Size = new System.Drawing.Size(53, 17);
-            this.radEatIn.TabIndex = 2;
+            this.radEatIn.TabIndex = 11;
             this.radEatIn.TabStop = true;
             this.radEatIn.Text = "Eat In";
             this.radEatIn.UseVisualStyleBackColor = true;
@@ -303,7 +303,7 @@
             this.gbOrderSummary.Location = new System.Drawing.Point(655, 123);
             this.gbOrderSummary.Name = "gbOrderSummary";
             this.gbOrderSummary.Size = new System.Drawing.Size(215, 305);
-            this.gbOrderSummary.TabIndex = 5;
+            this.gbOrderSummary.TabIndex = 21;
             this.gbOrderSummary.TabStop = false;
             this.gbOrderSummary.Text = "Order Summary";
             // 
@@ -406,26 +406,29 @@
             this.btnOrderPizza.Location = new System.Drawing.Point(284, 380);
             this.btnOrderPizza.Name = "btnOrderPizza";
             this.btnOrderPizza.Size = new System.Drawing.Size(118, 32);
-            this.btnOrderPizza.TabIndex = 6;
+            this.btnOrderPizza.TabIndex = 13;
             this.btnOrderPizza.Text = "Order Pizza";
             this.btnOrderPizza.UseVisualStyleBackColor = true;
             this.btnOrderPizza.Click += new System.EventHandler(this.btnOrderPizza_Click);
             // 
             // btnResetForm
             // 
+            this.btnResetForm.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.btnResetForm.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnResetForm.Location = new System.Drawing.Point(461, 380);
             this.btnResetForm.Name = "btnResetForm";
             this.btnResetForm.Size = new System.Drawing.Size(118, 32);
-            this.btnResetForm.TabIndex = 7;
+            this.btnResetForm.TabIndex = 14;
             this.btnResetForm.Text = "Reset Form";
             this.btnResetForm.UseVisualStyleBackColor = true;
             this.btnResetForm.Click += new System.EventHandler(this.btnResetForm_Click);
             // 
             // Form1
             // 
+            this.AcceptButton = this.btnOrderPizza;
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.CancelButton = this.btnResetForm;
             this.ClientSize = new System.Drawing.Size(892, 450);
             this.Controls.Add(this.btnResetForm);
             this.Controls.Add(this.btnOrderPizza);
