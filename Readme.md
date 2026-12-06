@@ -1,90 +1,135 @@
-# 🍕 Pizza Ordering System - Windows Forms
+<div align="center">
 
-A simple desktop application built with **C# and Windows Forms** that allows users to customize their pizza, select toppings and crust types, calculate the total price, and confirm their orders through an interactive graphical user interface.
+# 🍕 Pizza Ordering System – Windows Forms
+
+### A desktop app for customizing pizza orders with live price calculation
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![WinForms](https://img.shields.io/badge/Windows%20Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+
+</div>
+
+A simple desktop application built with **C# and Windows Forms** that lets users customize their pizza, select toppings and crust type, calculate the total price, and confirm their order through an interactive graphical interface.
+
+---
+
+## 📑 Table of Contents
+
+- [Project Overview](#-project-overview)
+- [Screenshots](#-screenshots)
+- [Features](#-features)
+- [Keyboard Navigation](#%EF%B8%8F-keyboard-navigation)
+- [Technologies Used](#%EF%B8%8F-technologies-used)
+- [Getting Started](#-getting-started)
+- [Project Structure](#-project-structure)
+- [Project Purpose](#-project-purpose)
+- [Author](#-author)
+
+---
 
 ## 📌 Project Overview
 
-The Pizza Ordering System provides a simple and user-friendly interface for creating customized pizza orders. Users can select their preferred pizza size, choose between different crust types, add multiple toppings, and select whether they want to eat in or take out.
+The Pizza Ordering System provides a simple, user-friendly interface for creating customized pizza orders. Users choose their pizza size, pick a crust type, add multiple toppings, and decide between eating in or taking out.
 
-The application dynamically updates the order summary and calculates the total price based on the selected options.
+The application updates the order summary and total price dynamically as the selections change.
 
-## ✨ Features
-
-- **Pizza Size Selection:** Choose between Small, Medium, and Large.
-- **Crust Type Selection:** Choose between Thin Crust and Thick Crust.
-- **Toppings Customization:** Add multiple toppings to your pizza:
-    - Extra Cheese
-    - Onions
-    - Mushrooms
-    - Olives
-    - Tomatoes
-    - Green Peppers
-- **Order Type:** Choose between Eat In and Take Out.
-- **Dynamic Order Summary:** Automatically displays the selected options.
-- **Price Calculation:** Calculates and updates the total price based on the selected options.
-- **Order Confirmation:** Displays a confirmation dialog before placing the order.
-- **Order Management:** Disables customization controls after a successful order.
-- **Reset Functionality:** Reset the form and start a new order.
-- **Keyboard Navigation:** Supports keyboard interaction across form controls:
-    - Use `Tab` to navigate between controls and option groups.
-    - Use the `Arrow Keys` to navigate between RadioButton options within the same group.
-    - Use `Space` to select or toggle CheckBox and RadioButton options.
-
-## 🛠️ Technologies Used
-
-- **Programming Language:** C#
-- **Framework:** Windows Forms (WinForms)
-- **IDE:** Microsoft Visual Studio
+---
 
 ## 📸 Screenshots
 
-### 1. Main Application Interface
+### 🏠 Main Application Interface
 
-The main interface where users can customize their pizza and view the order summary.
+The main interface where users customize their pizza and view the order summary.
 
-![Main Form](project-screenshots/Main_Form.png)
+<p align="center">
+  <img src="project-screenshots/Main_Form.png" alt="Main Form" width="60%">
+</p>
 
-### 2. Order Confirmation
+### 🧾 Ordering Flow
 
-A confirmation dialog appears when the user clicks the Order Pizza button.
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>1. Order Confirmation</strong><br>
+      <img src="project-screenshots/Confirm_After_Click_Order_Button.png" alt="Order Confirmation" width="100%"><br>
+      <em>A confirmation dialog appears when the user clicks <b>Order Pizza</b>.</em>
+    </td>
+    <td align="center" width="50%">
+      <strong>2. Successful Order</strong><br>
+      <img src="project-screenshots/Order_Placed_Successfully.png" alt="Successful Order" width="100%"><br>
+      <em>A success message is shown after confirming the order.</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>3. Controls Disabled After Ordering</strong><br>
+      <img src="project-screenshots/Order_Placed_Disable_Controlls_2.png" alt="Controls Disabled" width="100%"><br>
+      <em>Customization controls are disabled to prevent further changes.</em>
+    </td>
+    <td align="center" width="50%">
+      <strong>4. Reset Form</strong><br>
+      <img src="project-screenshots/After_Reset_Form.png" alt="Reset Form" width="100%"><br>
+      <em>The form returns to its default state for a new order.</em>
+    </td>
+  </tr>
+</table>
 
-![Order Confirmation](project-screenshots/Confirm_After_Click_Order_Button.png)
+---
 
-### 3. Successful Order
+## ✨ Features
 
-A success message is displayed after confirming the order.
+| Feature | Description |
+| --- | --- |
+| **Pizza Size Selection** | Choose between **Small**, **Medium**, and **Large**. |
+| **Crust Type Selection** | Choose between **Thin Crust** and **Thick Crust**. |
+| **Toppings Customization** | Add multiple toppings (see list below). |
+| **Order Type** | Choose between **Eat In** and **Take Out**. |
+| **Dynamic Order Summary** | Automatically displays the selected options. |
+| **Price Calculation** | Updates the total price based on the selected options. |
+| **Order Confirmation** | Shows a confirmation dialog before placing the order. |
+| **Order Management** | Disables customization controls after a successful order. |
+| **Reset Functionality** | Resets the form so a new order can be started. |
 
-![Successful Order](project-screenshots/Order_Placed_Successfully.png)
+**Available toppings:** Extra Cheese · Onions · Mushrooms · Olives · Tomatoes · Green Peppers
 
-### 4. Controls Disabled After Ordering
+## ⌨️ Keyboard Navigation
 
-The customization controls are disabled after the order is successfully placed to prevent further modifications.
+| Key | Action |
+| --- | --- |
+| `Tab` | Move between controls and option groups |
+| `Arrow Keys` | Move between RadioButton options within the same group |
+| `Space` | Select or toggle CheckBox and RadioButton options |
 
-![Controls Disabled](project-screenshots/Order_Placed_Disable_Controlls_2.png)
+---
 
-### 5. Reset Form
+## 🛠️ Technologies Used
 
-The form returns to its default state, allowing users to create a new order.
+| Technology | Usage |
+| --- | --- |
+| **C#** | Programming language |
+| **Windows Forms (WinForms)** | Desktop user interface |
+| **Microsoft Visual Studio** | Development environment |
 
-![Reset Form](project-screenshots/After_Reset_Form.png)
+---
 
 ## 🚀 Getting Started
 
-To run the project locally:
+**1. Clone the repository**
 
-1. Clone the repository:
+```bash
+git clone https://github.com/ahmed-aboalazayem/Pizza-Ordering-Project-WinForms.git
+```
 
-    ```bash
-    git clone https://github.com/ahmed-aboalazayem/Pizza-Ordering-Project-WinForms.git
-    ```
+**2. Open the solution**
 
-2. Open the solution file:
+Open `Pizza-Project.slnx` in Microsoft Visual Studio.
 
-    `Pizza-Project.slnx`
+**3. Build and run**
 
-3. Open the project using Microsoft Visual Studio.
+Build the solution, then press **Ctrl + F5** to run the application.
 
-4. Build and run the application.
+---
 
 ## 📁 Project Structure
 
@@ -97,7 +142,7 @@ Pizza-Project/
 │   ├── Main_Form.png
 │   ├── Confirm_After_Click_Order_Button.png
 │   ├── Order_Placed_Successfully.png
-│   ├── Order_Placed_Disable_Controlls.png
+│   ├── Order_Placed_Disable_Controlls_2.png
 │   └── After_Reset_Form.png
 │
 ├── Form1.cs
@@ -110,18 +155,30 @@ Pizza-Project/
 └── .gitignore
 ```
 
+---
+
 ## 🎯 Project Purpose
 
-This project was developed as a practical exercise to apply fundamental C# programming concepts and gain hands-on experience with Windows Forms application development.
+This project was developed as a practical exercise to apply fundamental C# programming concepts and gain hands-on experience with Windows Forms development.
 
-It focuses on working with Windows Forms controls, event handling, methods, conditional statements, and basic application logic.
+It focuses on:
+
+- Windows Forms controls
+- Event handling
+- Methods
+- Conditional statements
+- Basic application logic
+
+---
 
 ## 👨‍💻 Author
 
 **Ahmed Aboalazayem**
 
-[GitHub Profile](https://github.com/ahmed-aboalazayem)
+- GitHub: [@ahmed-aboalazayem](https://github.com/ahmed-aboalazayem)
 
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository!
+<p align="center">
+  ⭐ If you find this project interesting, feel free to explore the repository!
+</p>
